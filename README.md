@@ -11,7 +11,7 @@ Summary: Bootstrap 5 for Django
 
 Development: https://github.com/zostera/django-bootstrap5
 
-Documentation: https://github.com/zostera/django-bootstrap5#readme
+Documentation: https://django-bootstrap5.readthedocs.io/
 
 Current build status
 ====================
