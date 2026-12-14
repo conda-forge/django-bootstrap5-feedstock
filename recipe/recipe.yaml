@@ -23,8 +23,9 @@ requirements:
     - uv-build >=0.9.6,<0.13.0
     - pip
   run:
-    - python >=${{ python_min }},<4
+    - python >=${{ python_min }}
     - django >=5.2
+
 tests:
   - python:
       imports:
@@ -38,9 +39,11 @@ about:
   summary: Bootstrap 5 for Django
   homepage: https://github.com/zostera/django-bootstrap5
   license: BSD-3-Clause
-  license_file: LICENSE
+  license_file:
+    - AUTHORS
+    - LICENSE
   repository: https://github.com/zostera/django-bootstrap5
-  documentation: https://github.com/zostera/django-bootstrap5#readme
+  documentation: https://django-bootstrap5.readthedocs.io/
 
 extra:
   recipe-maintainers:
